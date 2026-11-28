@@ -8,7 +8,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks register",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "register"],
             "timeout": 10000
           }
         ]
@@ -17,7 +18,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks check",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "check"],
             "timeout": 10000
           }
         ]
@@ -26,7 +28,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs SessionStart",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "SessionStart"],
             "timeout": 30,
             "async": true
           }
@@ -38,7 +41,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks deregister",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "deregister"],
             "timeout": 10000
           }
         ]
@@ -47,7 +51,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs SessionEnd",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "SessionEnd"],
             "timeout": 30,
             "async": true
           }
@@ -59,7 +64,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs Setup",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "Setup"],
             "timeout": 30,
             "async": true
           }
@@ -71,7 +77,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs InstructionsLoaded",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "InstructionsLoaded"],
             "timeout": 30,
             "async": true
           }
@@ -83,7 +90,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks memory-nudge",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "memory-nudge"],
             "timeout": 5000
           }
         ]
@@ -94,7 +102,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs PreToolUse",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "PreToolUse"],
             "timeout": 30,
             "async": true
           }
@@ -106,7 +115,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks check",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "check"],
             "timeout": 10000
           }
         ]
@@ -115,7 +125,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs PostToolUse",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "PostToolUse"],
             "timeout": 30,
             "async": true
           }
@@ -127,7 +138,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs PostToolUseFailure",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "PostToolUseFailure"],
             "timeout": 30,
             "async": true
           }
@@ -139,7 +151,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs PostToolBatch",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "PostToolBatch"],
             "timeout": 30,
             "async": true
           }
@@ -151,7 +164,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs PermissionRequest",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "PermissionRequest"],
             "timeout": 30,
             "async": true
           }
@@ -163,7 +177,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs PermissionDenied",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "PermissionDenied"],
             "timeout": 30,
             "async": true
           }
@@ -175,7 +190,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.tts.smart_tts \"Your attention is needed\" --type notification",
+            "command": "python",
+            "args": ["-m", "liteharness.tts.smart_tts", "Your attention is needed", "--type", "notification"],
             "timeout": 30,
             "async": true
           }
@@ -185,7 +201,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs Notification",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "Notification"],
             "timeout": 30,
             "async": true
           }
@@ -197,7 +214,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs SubagentStart",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "SubagentStart"],
             "timeout": 30,
             "async": true
           }
@@ -209,7 +227,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.tts.smart_tts \"Task finished\" --type subagent",
+            "command": "python",
+            "args": ["-m", "liteharness.tts.smart_tts", "Task finished", "--type", "subagent"],
             "timeout": 30,
             "async": true
           }
@@ -219,7 +238,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs SubagentStop",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "SubagentStop"],
             "timeout": 30,
             "async": true
           }
@@ -231,7 +251,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks task-created",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "task-created"],
             "timeout": 10000,
             "async": true
           }
@@ -241,7 +262,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs TaskCreated",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "TaskCreated"],
             "timeout": 30,
             "async": true
           }
@@ -253,7 +275,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs TaskCompleted",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "TaskCompleted"],
             "timeout": 30,
             "async": true
           }
@@ -265,7 +288,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks bridge",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "bridge"],
             "timeout": 10000
           }
         ]
@@ -274,7 +298,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.tts.smart_tts \"Work complete\" --type stop",
+            "command": "python",
+            "args": ["-m", "liteharness.tts.smart_tts", "Work complete", "--type", "stop"],
             "timeout": 30,
             "async": true
           }
@@ -284,7 +309,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs Stop",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "Stop"],
             "timeout": 30,
             "async": true
           }
@@ -296,7 +322,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks stop-failure",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "stop-failure"],
             "timeout": 10000
           }
         ]
@@ -305,7 +332,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs StopFailure",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "StopFailure"],
             "timeout": 30,
             "async": true
           }
@@ -317,7 +345,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs TeammateIdle",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "TeammateIdle"],
             "timeout": 30,
             "async": true
           }
@@ -329,7 +358,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs ConfigChange",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "ConfigChange"],
             "timeout": 30,
             "async": true
           }
@@ -341,7 +371,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks cwd-changed",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "cwd-changed"],
             "timeout": 10000,
             "async": true
           }
@@ -351,7 +382,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs CwdChanged",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "CwdChanged"],
             "timeout": 30,
             "async": true
           }
@@ -363,7 +395,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs FileChanged",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "FileChanged"],
             "timeout": 30,
             "async": true
           }
@@ -375,7 +408,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks worktree-create",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "worktree-create"],
             "timeout": 10000
           }
         ]
@@ -384,7 +418,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs WorktreeCreate",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "WorktreeCreate"],
             "timeout": 30,
             "async": true
           }
@@ -396,7 +431,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks worktree-remove",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "worktree-remove"],
             "timeout": 10000,
             "async": true
           }
@@ -406,7 +442,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs WorktreeRemove",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "WorktreeRemove"],
             "timeout": 30,
             "async": true
           }
@@ -418,13 +455,15 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks compact-backup",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "compact-backup"],
             "timeout": 180,
             "async": true
           },
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs PreCompact",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "PreCompact"],
             "timeout": 30,
             "async": true
           }
@@ -436,13 +475,15 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks compact-log",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "compact-log"],
             "timeout": 30,
             "async": true
           },
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs PostCompact",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "PostCompact"],
             "timeout": 30,
             "async": true
           }
@@ -454,7 +495,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs Elicitation",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "Elicitation"],
             "timeout": 30,
             "async": true
           }
@@ -466,7 +508,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -m liteharness.hooks obs ElicitationResult",
+            "command": "python",
+            "args": ["-m", "liteharness.hooks", "obs", "ElicitationResult"],
             "timeout": 30,
             "async": true
           }
