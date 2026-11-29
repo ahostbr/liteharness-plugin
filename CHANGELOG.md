@@ -3,6 +3,14 @@
 User-facing changes are grouped by version using [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Historical source landing dates below are not reconstructed publication timestamps.
 
+## [1.0.28] — 2026-11-28
+
+### Changed
+- The canvas display doctrine every tier receives inside LiteSuite (`prompts/canvas-display.md`)
+  opens with one rule: with LiteSuite running, media the human should see is shown through it
+  (`ask action=media`), and a bare file path in chat is not shown. liteharness 0.4.12 puts the
+  same rule in the startup cheatsheet and on the role card printed after a compaction.
+
 ## [1.0.26] — Unreleased
 
 ### Removed

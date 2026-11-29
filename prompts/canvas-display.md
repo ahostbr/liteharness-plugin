@@ -1,5 +1,11 @@
 # Show finished results — canvas display
 
+**HARD RULE for every tier (the user, 2026-11-25): LiteSuite running = all media is shown through it.**
+Every image, video, audio clip or page the human should see goes through LiteSuite:
+`ask action=media path=<abs path> title=...` (MCP `ask` or `theater`, or `lst run ask action=media path=...`;
+interactive pages go through Theater). A bare file path in chat is not "shown"; do not hand the human a path to open.
+Only when LiteSuite is down (the agent bridge on 127.0.0.1:7423 does not answer) give the path, and say it was not shown.
+
 Inside a supported LiteSuite session, show the final artifact the human should
 see: a render, screenshot, generated model, video or report screenshot. Present
 once per result. Keep logs, diffs, command output, status and work in progress in
