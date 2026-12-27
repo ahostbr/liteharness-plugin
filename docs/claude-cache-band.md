@@ -143,7 +143,7 @@ in the installed build, reserved for the leader's separately scheduled probe.
 Use an explicit manifest target for plugin validation. `claude plugin validate .`
 selects this repository's **marketplace** and can report success without analyzing
 mods. Explicit plugin-manifest validation reports clean A hooks but four existing
-origin diagnostics: YAML frontmatter in `agents/pentest-pre-recon.md`,
+origin diagnostics: YAML frontmatter in one agent file (since removed),
 `commands/loadnow.md`, `commands/savenow.md`; and `.mcp.json`'s URL server missing
 `type`. An archive of origin reproduces those diagnostics. They are not fixed by
 A and do not prove whole-plugin unloadability. A minimal manifest/hooks/mods

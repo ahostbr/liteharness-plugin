@@ -3,6 +3,20 @@
 User-facing changes are grouped by version using [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Historical source landing dates below are not reconstructed publication timestamps.
 
+## [1.0.29] — 2026-12-26
+
+A licence clean-up. No hook, command or program changed.
+
+### Removed
+- The skill `ls-pdf`. Its licence does not allow passing it on.
+- The skill `ls-typescript-react-reviewer` and the agent types `meta-agent`, `mp-builder`, `mp-validator` and
+  `pentest-*` (nine). They hold text from projects without a licence or under one that does not fit this plugin.
+
+### Added
+- `THIRD_PARTY.md` names every part of the plugin that came from another project. The authors' licence texts now
+  stand beside `ls-taste`, `ls-caveman-mode`, `ls-find-skills` and `ls-design-huashu`; `ls-gauntlet` and
+  `ls-canvas-design` name their source, its licence and that they were changed.
+
 ## [1.0.28] — 2026-11-28
 
 ### Changed
