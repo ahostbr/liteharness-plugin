@@ -11,6 +11,8 @@ description: |
   For skills: uses Claude Code's built-in eval system (run_eval.py) to measure trigger accuracy,
   then mutates the skill description. Use when you want an agent or skill to improve itself
   over N cycles without manual intervention.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Train — Autonomous Agent & Skill Trainer

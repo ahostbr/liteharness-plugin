@@ -1,6 +1,8 @@
 ---
 name: ls-local-batch-agent
 description: Spawn isolated, headless LiteTUI local-model agents for evidence-only batch judgments with a polymathic preamble. Use for branch censuses, dossiers, or similar repeated read-only tasks.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Local batch agent

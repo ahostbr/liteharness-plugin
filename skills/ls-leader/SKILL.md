@@ -1,6 +1,8 @@
 ---
 name: ls-leader
 description: "Team Lead bootstrap for LiteSuite — spawns and manages workers, reports to orchestrator."
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # LiteSuite Leader — Team Lead Bootstrap

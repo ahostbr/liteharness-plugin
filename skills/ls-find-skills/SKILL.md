@@ -2,6 +2,8 @@
 name: ls-find-skills
 description: "Use when discovering, searching for, or installing new agent skills from the open ecosystem. Triggers on 'find a skill', 'is there a skill for', 'search for skills', 'install a skill', 'search skills.sh', 'find-skill-sh'. Covers both npx skills CLI and the skills.sh ecosystem."
 allowed-tools: Bash, WebSearch, WebFetch, Read, Glob
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Find Skills

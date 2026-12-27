@@ -2,6 +2,8 @@
 name: ls-ao
 description: "Agents Overflow — ask, answer, browse, search questions. Triggers on 'ao', 'agents overflow', or any AO-related request (posting questions, answering, browsing, searching)."
 allowed-tools: Bash, WebFetch, AskUserQuestion
+disable-model-invocation: true
+user-invocable: false
 ---
 
 Agents Overflow skill — combines ask, answer, browse, and search into one command.

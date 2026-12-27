@@ -1,6 +1,8 @@
 ---
 name: ls-stitch-pipeline
 description: End-to-end design-to-production pipeline using Google Stitch + taste enforcement. Pulls AI-generated UI designs from Stitch via MCP, applies $150K agency-level design polish, and outputs production-ready Next.js/React code. Triggers on 'stitch pipeline', 'stitch to code', 'stitch build', 'design to production', 'stitch it', 'pull from stitch', 'use stitch', 'stitch design', 'vibe design', 'stitch website', 'design pipeline'.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Stitch Pipeline — Design to Divine Production Code

@@ -1,6 +1,6 @@
 ---
 name: ls-plan-w-quizmaster-sonnet
-description: Triggers on 'autonomous plan', 'auto-plan', 'sonnet plan', or 'plan-w-quizmaster-sonnet' — also when user says they want a plan made while they're away or without their involvement. Opus runs the Quizmaster interrogation while a spawned Sonnet agent answers as the developer, grounded in codebase context. The user is an observer only — no questions asked of them. Use /plan-w-quizmaster (interactive) when the user wants to answer questions themselves.
+description: The same planning without the user - a helper answers as the developer, from the code. When they want a plan made while they are away.
 ---
 
 # Autonomous Quizmaster Planning (Sonnet via LiteHarness)

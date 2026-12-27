@@ -1,6 +1,8 @@
 ---
 name: ls-worker
 description: "Worker bootstrap for LiteSuite — executes tasks, reports to leader."
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # LiteSuite Worker — Worker Bootstrap

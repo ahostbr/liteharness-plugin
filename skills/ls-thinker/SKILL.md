@@ -1,6 +1,8 @@
 ---
 name: ls-thinker
 description: "Thinker bootstrap for LiteSuite — read-only analysis and advisory role."
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # LiteSuite Thinker — Analysis Bootstrap

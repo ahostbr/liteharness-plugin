@@ -7,6 +7,8 @@ description: >
   doubt) → PASS / WARN / BLOCK. BLOCK self-repairs (max 2 retries) then escalates to a human. Set
   the bar at the eval, not the demo. Triggers on 'eval-gate', 'gate this', 'run the gate', 'score
   this deliverable' — run before promoting any builder deliverable to the critic tier.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Trajectory-Eval Gate — Set the Bar at the Eval, Not the Demo

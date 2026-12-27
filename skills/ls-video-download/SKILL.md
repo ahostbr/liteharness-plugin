@@ -2,6 +2,8 @@
 name: ls-video-download
 description: Download YouTube videos via yt-dlp and sync them into LiteSuite's YouTube ecosystem. Extracts metadata, saves to LiteSuite's data directory, registers in LiteSuite's YouTube database. Supports transcript grabbing, frame extraction, and audio-only mode. Triggers on '/video-download', 'download this video', 'download video', 'save this video', 'grab this video', 'download from youtube', 'yt-dlp download'.
 allowed-tools: Bash(yt-dlp:*), Bash(python:*), Bash(ffmpeg:*), Bash(sqlite3:*), Bash(powershell.exe:*)
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # /video-download - YouTube Video Downloader with LiteSuite Sync

@@ -2,6 +2,8 @@
 name: ls-canvas-design
 description: Use when creating posters, visual art, graphic designs, or static visual compositions as .png or .pdf. Triggers on 'create a poster', 'design a poster', 'make artwork', 'create visual art', 'design something beautiful', 'graphic design'.
 license: Apache-2.0, complete terms in LICENSE.txt. From anthropics/skills, changed for LiteHarness (name, description, font path).
+disable-model-invocation: true
+user-invocable: false
 ---
 
 These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.

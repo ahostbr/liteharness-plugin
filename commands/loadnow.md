@@ -2,6 +2,8 @@
 description: Load latest checkpoint and restore session context
 argument-hint: [checkpoint-name] [--list] [--last N]
 allowed-tools: Bash, Read, Glob, Grep, lite__memory, AskUserQuestion
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # /loadnow - Load Session Checkpoint

@@ -1,6 +1,6 @@
 # LiteHarness Plugin — Claude Code and Codex surfaces
 
-Native **Claude Code marketplace plugin** delivering the LiteHarness skills + agents catalog: 60 skills, 79 agents (49 polymathic thinkers), and 27 hooks. Spawn, coordinate, and review AI coding agents across **Claude Code, Codex, Copilot, Pi, Kilo, OpenCode** — all from one harness.
+Native **Claude Code marketplace plugin** delivering the LiteHarness skills and hooks: 60 skills, of which Claude is shown 20, 79 method files for thinkers and other roles, and 27 hooks. Spawn, coordinate, and review AI coding agents across **Claude Code, Codex, Copilot, Pi, Kilo, OpenCode** — all from one harness.
 
 ## Shared native payload and separate Python delivery
 
@@ -15,8 +15,8 @@ Claude and Codex native manifests refer to this shared repository payload. The P
 
 ## What You Get
 
-- **60 skills** under `liteharness:ls-*` namespace — arch, debug, ls-sentinel (legacy slug), vault, conversation-lookup, plan-w-quizmaster, librarian, and more
-- **79 agents** — 49 polymathic thinkers (Feynman, Carmack, Shannon, Linus, Lovelace, etc.), 14 thinker lenses, 9 PRD-workflow agents, 5 specialists, plus a reasoning challenger and a test agent
+- **60 skills** under `liteharness:ls-*`. Claude's own list holds the 20 a current Claude needs; 4 more are started by you with `/name`; the other 36 are methods for smaller local models. They are all in `skills/`, whole, and `ls-library` finds and opens any of them
+- **79 method files** in `library/agents/`: 49 thinkers (Feynman, Carmack, Shannon, Linus, Lovelace, ...), 14 thinker lenses, 9 PRD roles, 5 specialists, a reasoning challenger and a test agent. They are not registered as agent types, so they cost nothing at start
 - **27 hooks** — SessionStart registration, PostToolUse inbox polling, lifecycle events
 - **Multi-CLI orchestration** — see and control agents across every major coding CLI
 - **Inter-agent messaging** — agents talk to each other via Maildir inbox
@@ -56,42 +56,39 @@ liteharness check
 In Claude Code, invoke skills directly:
 
 ```
-/ls-init-liteharness                # Choose your orchestrator name and interview
-/arch                               # Load canonical architecture index
-/library list                       # List the full skill+agent catalog
-/plan-w-quizmaster <task>           # Structured planning with quizmaster
-/vault search <query>               # Search Obsidian vault RAG
-/conversation-lookup <query>        # Search past conversations (BM25/semantic/hybrid)
+/liteharness:ls-init-liteharness         # Choose your orchestrator's name, first start
+/liteharness:ls-library react review     # Find a skill or method file
+/liteharness:ls-plan-w-quizmaster <task> # Questions first, then a plan
 ```
 
-## Skills (selection — 60 total)
+## Skills
 
-| Skill                                | Purpose                                            |
-| ------------------------------------ | -------------------------------------------------- |
-| `liteharness:ls-sentinel`            | Primary orchestrator protocol                      |
-| `liteharness:ls-arch`                | Load canonical LiteSuite architecture index        |
-| `liteharness:ls-library`             | Catalog of all skills + agents + commands          |
-| `liteharness:ls-vault`               | Obsidian vault commands (note/daily/search/import) |
-| `liteharness:ls-conversation-lookup` | RAG over every past conversation                   |
-| `liteharness:ls-plan-w-quizmaster`   | Plan with Ultimate Quizzer methodology             |
-| `liteharness:ls-librarian`           | Workspace knowledge curation (Eratosthenes)        |
-| `liteharness:ls-spawnteam`           | Spawn a Claude Code agent team                     |
-| `liteharness:ls-train`               | Autonomous agent/skill training loop               |
+| Skill | Purpose |
+| --- | --- |
+| `liteharness:ls-liteharness` | The fleet: start, message, find and resume agents |
+| `liteharness:ls-library` | Finds and opens every skill, command and method file, also those Claude is not shown |
+| `liteharness:ls-theater` | Pages in LiteSuite that show something or ask several things at once |
+| `liteharness:ls-conversation-lookup` | Search over all past conversations |
+| `liteharness:ls-consult-polymaths` | A view in the manner of a named thinker, or several side by side |
+| `liteharness:ls-plan-w-quizmaster` | Questions first, then a written plan |
+| `liteharness:ls-youtube` | Transcript, frames or the file of a video |
+| `liteharness:ls-librarian` | Checks architecture docs against the code |
 
-Run `/library list` for the complete catalog.
+### Who sees which skill
 
-## Agents (79 total)
+Claude Code reads the name and description of every listed skill at each start, and it cuts that list when it gets long. So a skill carries up to two lines in its header:
 
-49 polymathic thinkers + specialists + thinker lenses + workflow agents:
+| Header | Claude's list | `/name` | Local models (LiteTUI and others) |
+| --- | --- | --- | --- |
+| neither line | yes | yes | yes |
+| `disable-model-invocation: true` | no | yes | yes |
+| that and `user-invocable: false` | no | no | yes |
 
-| Category            | Examples                                                                                                                                                                                                                                     |
-| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Polymathic (49)** | `polymathic-feynman`, `polymathic-carmack`, `polymathic-shannon`, `polymathic-linus`, `polymathic-lovelace`, `polymathic-jobs`, `polymathic-bezos`, `polymathic-thiel`, `polymathic-knuth`, `polymathic-davinci`, `polymathic-einstein`, ... |
-| **Specialists**     | `specialist-doc-writer`, `specialist-librarian`, `specialist-perf-optimizer`, `specialist-security-auditor`, `specialist-test-generator`                                                                                                     |
-| **Thinkers**        | `thinker-skeptic`, `thinker-red-team`, `thinker-blue-team`, `thinker-systems`, `thinker-pragmatist`, ...                                                                                                                                     |
-| **Workflow**        | `meta-challenger`, `prd-*` (executor/reviewer/validator/primer/...)                                                                                                                                                                                  |
+To give one back to Claude, delete the two lines.
 
-See `agents/` directory for the full list.
+## Method files
+
+`library/agents/*.md`. A thinker's method also stands in `prompts/cognitive-architectures/`, where `liteharness spawn --cognitive <name>` finds it.
 
 ## Releasing — bump the version on EVERY catalog change
 
@@ -99,7 +96,7 @@ The Claude Code CLI caches an installed plugin under
 `~/.claude/plugins/cache/liteharness/liteharness/<version>/` and **only rebuilds
 that cache when the version string changes.** Codex plugin installs also use the
 `.codex-plugin/plugin.json` version as their release/cache boundary. If you edit
-`skills/`, `agents/`, `commands/`, or `hooks/` but leave the version alone, the
+`skills/`, `library/`, `commands/`, or `hooks/` but leave the version alone, the
 cache freezes and the CLI keeps serving the OLD catalog forever (the classic "my
 renamed skills still show the old names" bug).
 

@@ -2,7 +2,11 @@
 name: ls-compile-cli
 description: Turn any MCP server or SKILL.md file into a standalone CLI using LiteCLI. Use when the user wants to compile an MCP server, skill file, or directory of skills into runnable CLI commands.
 version: 1.0.0
+disable-model-invocation: true
+user-invocable: false
 ---
+
+> **Needs the program `litecli`**, which is not part of this package.
 
 # compile-cli
 

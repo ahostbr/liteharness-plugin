@@ -1,6 +1,8 @@
 ---
 name: ls-video-lens
 description: Use when the user wants to download a YouTube video and extract, caption, or index its frames visually. Triggers on 'index this video', 'caption video frames', 'extract frames', 'video-lens', 'analyze video visually', 'what happens in this video', 'frame by frame', 'video breakdown', 'screenshot every X seconds'.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # video-lens

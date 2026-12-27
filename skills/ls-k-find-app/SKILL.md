@@ -2,6 +2,8 @@
 name: ls-k-find-app
 description: Use when searching for a reference LLM app, AI project, or code example to learn from before building something new. Triggers on 'find an app like', 'show me an example of', 'reference project for', 'k-find-app'. Searches a local catalog of 207 apps then analyzes real GitHub source code.
 allowed-tools: Read, WebFetch, WebSearch, AskUserQuestion, Glob
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # /k-find-app — Find & Analyze a Reference LLM App

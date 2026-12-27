@@ -8,6 +8,8 @@ description: |
   'improve skill descriptions', 'run self-improvement', 'make skills better'.
 version: "1.0.0"
 tags: [meta, self-improvement, training, litecli, automation]
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Self-Improve — Autonomous Skill Description Optimizer

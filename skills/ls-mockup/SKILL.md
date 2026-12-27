@@ -1,6 +1,8 @@
 ---
 name: ls-mockup
 description: "Compatibility alias for ls-theater; use the canonical Theater workflow."
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Compatibility alias

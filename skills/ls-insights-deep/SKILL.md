@@ -1,6 +1,8 @@
 ---
 name: ls-insights-deep
 description: Deep usage insights across ALL Claude Code sessions (full history, not just recent). Scans every JSONL conversation file, merges with facets and session-meta, then generates a beautiful visual HTML report using the mockup skill. Use when you want comprehensive analysis covering months of sessions, not just the last 50-60.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Deep Insights

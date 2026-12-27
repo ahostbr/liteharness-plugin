@@ -1,6 +1,8 @@
 ---
 name: ls-reviewer
 description: "Reviewer bootstrap for LiteSuite — code review and quality assessment."
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # LiteSuite Reviewer — Code Review Bootstrap
@@ -44,8 +46,8 @@ python -m liteharness.cli send <requester-id> "REVIEW: <verdict>
 
 > **Note:** These paths assume the plugin is installed. Resolve relative to `${CLAUDE_SKILL_DIR}` (the directory containing this SKILL.md).
 
-- Reviewer preamble: `${CLAUDE_SKILL_DIR}/../prompts/preambles/reviewer-preamble.md`
-- Cognitive architectures: `${CLAUDE_SKILL_DIR}/../prompts/cognitive-architectures/reviewers/`
+- Reviewer preamble: `${CLAUDE_SKILL_DIR}/../../prompts/preambles/reviewer-preamble.md`
+- Cognitive architectures: `${CLAUDE_SKILL_DIR}/../../prompts/cognitive-architectures/reviewers/`
 
 ## Review Verdicts
 

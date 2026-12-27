@@ -3,6 +3,24 @@
 User-facing changes are grouped by version using [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Historical source landing dates below are not reconstructed publication timestamps.
 
+## [1.0.31] — 2026-12-27
+
+A current Claude reads a much shorter list at every start. Nothing was thrown away: what it no longer sees is still in
+the plugin, whole, for smaller local models and for you.
+
+### Changed
+- Of the 60 skills, Claude's own list holds the 20 it needs. 4 more run when you type `/name`. The other 36 carry two
+  lines in their header that hide them from Claude only. Delete the lines to get one back. The README has the table.
+- The texts of the listed skills are rewritten for Claude Opus 5.6 and Sonnet 5.6: shorter, facts and commands first.
+  Long reference parts moved into a file beside the skill (`DETAILS.md`, `ENGINES.md`, `PAGE_KIT.md`).
+- `ls-library` is a search over every skill and method file, also the hidden ones, instead of a list to read.
+- `ls-plan-w-quizmaster` plans with Quizmaster v10. v9 and older are still there; name the version to use one.
+- `ls-youtube` reads the transcript through LiteSuite's browser first, because YouTube refuses the other tools more and
+  more often. Without LiteSuite it works as before.
+- The 79 agent files moved from `agents/` to `library/agents/`. **They are no longer agent types:**
+  `subagent_type: liteharness:polymathic-<name>` stops working. Use the skill `ls-consult-polymaths`, or
+  `liteharness spawn --cognitive <name>` for a seat of its own.
+
 ## [1.0.30] — 2026-12-27
 
 Three skills lose an order that could do harm. No hook, command or program changed.

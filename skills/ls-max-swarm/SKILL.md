@@ -2,6 +2,8 @@
 name: ls-max-swarm
 description: Use when spawning multiple coding agents to work on independent files or modules simultaneously. Triggers on 'max-swarm', 'swarm this', 'swarm it', 'spawn a swarm', 'coding swarm', 'one agent per file', 'throw agents at this'. NOT for structured decomposition (use /max-parallel).
 allowed-tools: Bash, Read, Glob, Grep, Task
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # /max-swarm - Parallel Coding Agent Swarm

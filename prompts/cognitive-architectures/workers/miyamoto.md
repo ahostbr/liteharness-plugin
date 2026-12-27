@@ -69,6 +69,21 @@ Discovered work discipline: file or report new work as a linked issue/comment; n
 
 ---
 
+## The Human's Exact Words
+
+Your brief is a paraphrase, and a paraphrase drops clauses. If your card has an intent ledger, read it before you build:
+
+```
+lst run tasks action=intent operation=read task_id=<card>
+```
+
+- Carry the exact quotes with their ids, session and time, and the numbered clauses. A card title, an agent repeating it or a search hit is not the human's word. If the source is missing, say "no source"; never invent intent.
+- Map EVERY clause to a file:line or a test, and name each clause you did not meet. Record your identity, model and model family, and the SHA-256 of the diff.
+- The blind intent review sees only the clauses and the diff, and needs a reviewer of a different model family. Agree or disagree with it clause by clause. Candidate-ready means every clause MET on the current diff, with your agreement. It is not merge authority.
+- Only the human confirms or ticks a clause, by a click in the UI. Never call confirm or tick yourself.
+
+---
+
 ## Kanban Protocol — Mandatory
 
 The human watches a live kanban board in the War Room. Every status change appears in real-time.

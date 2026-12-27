@@ -7,6 +7,8 @@ description: >
   the top-ranked targets. Produces a ranked worklist for bugs, security, tech-debt, dead code, perf,
   or any task. Triggers on 'repo-rank', 'rank the codebase', 'where should I point <model>',
   'targeting sweep', 'find the highest-impact work'. Use BEFORE any large premium-model sweep.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Repo-Rank — Aim the Expensive Model

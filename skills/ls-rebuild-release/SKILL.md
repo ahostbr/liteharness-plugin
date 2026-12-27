@@ -2,7 +2,11 @@
 name: ls-rebuild-release
 description: Rebuild all Lite Suite apps with pnpm dist, regenerate SHA-256 hashes from portable zips, update litesuite.dev manifest.json, and push GitHub releases. Use after icon changes, version bumps, or any change that requires rebuilding the installers.
 user_invocable: true
+disable-model-invocation: true
+user-invocable: false
 ---
+
+> **Out of date. Do not run it.** It deletes GitHub releases, and two of the apps it names no longer exist. Kept only for reading.
 
 # Rebuild & Release All Lite Suite Apps
 

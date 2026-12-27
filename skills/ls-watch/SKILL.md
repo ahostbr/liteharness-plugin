@@ -1,6 +1,8 @@
 ---
 name: ls-watch
 description: Spawn background bash watchers that monitor for conditions and notify the conversation when triggered. Watch for files to appear, ports to open/close, processes to exit, commands to succeed, regex patterns in log files, HTTP endpoints to respond, or RSS/Atom feeds for new entries. Triggers on '/watch', 'watch for', 'notify me when', 'alert when', 'wait for', 'monitor until', 'tell me when', 'watch this port', 'watch this file', 'watch this process', 'watch this URL', 'watch this feed', 'watch this channel', 'alert me when a new video', 'monitor this site'.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # /watch - Background Condition Watchers

@@ -1,7 +1,11 @@
 ---
 name: ls-spawnteam
 description: Use when the user wants to spawn a Claude Agent Team for collaborative multi-agent work on a task. Triggers on 'spawn team', 'spawnteam', 'create a team', 'team up', 'spawn agents for', 'collaborative agents', 'multi-agent team', 'agent team', 'set up a team', 'spin up a team', 'get a team working on', 'thinker-debate', 'prd-workflow', 'security-audit team', 'code-review team', 'feature-dev team'. NOT for single-agent subagent spawning (use Agent tool), NOT for file-level swarms (use /max-swarm), NOT for structured parallel decomposition (use /max-parallel).
+disable-model-invocation: true
+user-invocable: false
 ---
+
+> **Broken as it stands:** the prompt files under `ai/prompt_packs` are not shipped.
 
 # Spawn Claude Agent Team
 
@@ -321,9 +325,9 @@ Built-in team configurations. Templates marked with **[prompt-pack]** load rich 
 
 | Short Name | Model ID                  |
 | ---------- | ------------------------- |
-| Opus       | claude-opus-4-8           |
-| Sonnet     | claude-sonnet-4-6         |
-| Haiku      | claude-haiku-4-5-20251001 |
+| Opus       | claude-opus-5-6           |
+| Sonnet     | claude-sonnet-5-6         |
+| Haiku      | claude-haiku-5-5 |
 
 Default to Sonnet. Use Opus for architecture/complex reasoning. Use Haiku for simple read-only tasks.
 

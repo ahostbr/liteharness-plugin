@@ -2,6 +2,8 @@
 description: Save session checkpoint to LCM memory
 argument-hint: [descriptive-name] [--tags tag1,tag2] [--plan path/to/plan.md]
 allowed-tools: Bash, Read, Glob, Grep, lite__memory, AskUserQuestion
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # /savenow - Save Session Checkpoint

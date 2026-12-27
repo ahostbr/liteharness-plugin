@@ -1,7 +1,11 @@
 ---
 name: ls-devstral
 description: Spawn a local Devstral coding agent running on LM Studio. Use when asked to '/devstral', 'use devstral', 'ask devstral', 'local agent', 'run this on devstral', 'devstral this'. Routes tasks through the local model_router.py proxy at port 5111 which transparently forwards devstral requests to LM Studio while keeping Anthropic calls working normally.
+disable-model-invocation: true
+user-invocable: false
 ---
+
+> **Broken as it stands:** the proxy file it needs is no longer shipped. Never load a model without asking the user.
 
 # /devstral — Local Devstral Agent via LM Studio
 

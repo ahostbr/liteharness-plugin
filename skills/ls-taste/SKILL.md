@@ -1,6 +1,8 @@
 ---
 name: ls-taste
 description: Premium web design skill — applies high-end agency-level design principles to new or existing websites. Audits for AI design cliches, enforces elite typography, color calibration, layout diversification, motion choreography, and performance guardrails. Use when building or redesigning websites, landing pages, dashboards, or any frontend to look like a $150K agency build instead of generic AI output. Triggers on 'taste', 'apply taste skill', 'redesign this site', 'make it premium', 'high-end design', 'anti-slop', 'upgrade the design', 'make it look expensive', 'agency quality', 'awwwards tier'.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Taste — Premium Web Design System

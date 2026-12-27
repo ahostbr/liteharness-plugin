@@ -1,6 +1,8 @@
 ---
 name: ls-arch-gen
 description: Generate or update architecture documentation for any project. Dispatches scout agents to explore the codebase, then writes structured architecture docs with an INDEX. Triggers on 'generate arch docs', 'create architecture docs', 'update arch docs', 'document this project', 'arch-gen', 'generate documentation'.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Architecture Documentation Generator

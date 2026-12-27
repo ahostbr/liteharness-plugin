@@ -1,6 +1,8 @@
 ---
 name: ls-litewatch
 description: Use when the user wants screen awareness or visual context about what they're doing. Triggers on 'what's on my screen', 'start litewatch', 'watch my screen', 'screen awareness'. Launches the LiteWatch TUI to capture screenshots via local VLM and periodically checks screen_context.txt.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # LiteWatch — Screen Awareness

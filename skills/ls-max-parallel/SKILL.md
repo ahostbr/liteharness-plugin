@@ -2,6 +2,8 @@
 name: ls-max-parallel
 description: "Use when decomposing a task into parallel subtasks with structured subagent spawning. Triggers on 'max parallel', 'parallelize this', 'spawn subagents', 'decompose and parallelize', 'break this into parallel tasks', 'recursive decomposition'. NOT for simple agent swarms (use /max-swarm)."
 allowed-tools: Task, TaskCreate, TaskUpdate, TaskList, Read, Glob, Grep
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Maximum Parallelism Mode Activated

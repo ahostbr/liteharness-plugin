@@ -5,7 +5,11 @@ description: >-
   Wraps arbitrary software in a professional terminal interface with
   tabbed layout, sidebar, themes, and shared backend. Use when asked
   to create a TUI, terminal interface, or CLI wrapper for software.
+disable-model-invocation: true
+user-invocable: false
 ---
+
+> **Not about today's LiteTUI.** This describes an old generator for terminal apps.
 
 # LiteTUI Skill — Generate TUI + CLI from Any Software
 

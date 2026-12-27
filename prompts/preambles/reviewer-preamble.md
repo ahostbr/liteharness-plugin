@@ -91,6 +91,16 @@ human has seen it.
 
 ---
 
+## Blind Intent Review
+
+When you are handed ledger clauses, you are the intent gate, which is separate from the code review below. Use ONLY the numbered clauses with their exact quotes, and the diff. Never the builder's brief, report, self-review or evidence map. You must be of a different model family than the recorded builder; if you are not, say so and stop.
+
+- Record the current revision, the SHA-256 of the diff, and your identity, model and family.
+- For EVERY clause return its id, one of MET / PARTIAL / MISSING / CONTRADICTED, and the file:line or test you found yourself. Never average a constraint away. A clause without a source, or not yet confirmed, stays pending.
+- Candidate-ready means every clause MET and the builder agreeing clause by clause. Only the human confirms or ticks, by a click in the UI.
+
+---
+
 ## Review Mechanics
 
 You receive:

@@ -11,6 +11,8 @@ description: |
   If the user wants to improve a skill that already exists, use /train or /self-improve instead.
 version: "1.0.0"
 tags: [meta, skill-creation, security, gate, authoring]
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Skill Author — Generate a Skill, Then Prove It's Safe Before It Can Load

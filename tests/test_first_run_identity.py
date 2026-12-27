@@ -6,6 +6,7 @@ No registration, watcher, bridge, model, or installed-home actions are executed.
 import importlib.util
 import os
 import re
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -13,9 +14,8 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 PYTHON_ROOT = Path(os.environ['T0322_PAIRED_OSS_ROOT'])
-spec = importlib.util.spec_from_file_location('paired_prompts', PYTHON_ROOT / 'liteharness/prompts.py')
-prompts = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(prompts)
+sys.path.insert(0, str(PYTHON_ROOT))  # as a package: prompts.py imports its neighbours
+from liteharness import prompts  # noqa: E402
 
 
 class FirstRunIdentityTests(unittest.TestCase):
@@ -33,8 +33,8 @@ class FirstRunIdentityTests(unittest.TestCase):
         self.assertIn('Codex: `$<slug>`', skill)
         bootstrap = (ROOT / 'skills/ls-sentinel/SKILL.md').read_text(encoding='utf-8')
         self.assertNotIn('--cli claude-code', bootstrap)
-        self.assertIn('--cli <active-cli>', bootstrap)
-        self.assertIn('Record the chosen orchestrator name and active CLI', bootstrap)
+        # Since 1.0.31 that skill is about the canvas only: it must not register anybody.
+        self.assertNotIn('liteharness.cli register', bootstrap)
 
     def test_confirmed_answers_persist_and_load_with_actual_paired_api(self):
         for cli, directory in [('claude-code', '.claude'), ('codex-cli', '.agents')]:
@@ -104,7 +104,7 @@ class FirstRunIdentityTests(unittest.TestCase):
         with patch.object(versions, '_git', return_value='\n'.join(['.claude-plugin/plugin.json', '.claude-plugin/marketplace.json', '.codex-plugin/plugin.json'])), patch.object(versions, '_read', side_effect=lambda path, ref: (ROOT / path).read_text(encoding='utf-8')):
             sites = versions.collect(None)
         self.assertEqual(len(sites), 4)
-        self.assertEqual({value for _, _, value in sites}, {'1.0.30'})
+        self.assertEqual({value for _, _, value in sites}, {'1.0.31'})
         cache = (ROOT / 'docs/claude-cache-band.md').read_text(encoding='utf-8')
         self.assertIn('**1.0.19** is the local integration candidate', cache)
         self.assertNotIn('remains unchanged at all four', cache)

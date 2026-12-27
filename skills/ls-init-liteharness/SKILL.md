@@ -8,6 +8,7 @@ triggers:
   - personalize the harness
   - onboard me
   - create my orchestrator
+disable-model-invocation: true
 ---
 
 # /init-liteharness — Onboarding Wizard

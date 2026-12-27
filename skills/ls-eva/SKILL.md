@@ -1,6 +1,8 @@
 ---
 name: ls-eva
 description: Use when the user launches Claude from inside the LiteEVA panel, wants to create or work on a video project, or asks about agentic video editing. Subcommands — remotion, voiceover, music, ffmpeg. Triggers on 'LiteEVA', 'open EVA', 'launch EVA', 'video project', 'start a video', 'new video', 'EVA panel', 'video editor', 'create video', 'work on video', 'remotion', 'composition', 'render video', 'voiceover', 'TTS', 'generate narration', 'generate music', 'soundtrack', 'ACE-Step', 'ffmpeg', 'trim video', 'compress video', 'platform export'.
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # LiteEVA — Agentic Video Editor
