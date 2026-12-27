@@ -3,6 +3,18 @@
 User-facing changes are grouped by version using [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Historical source landing dates below are not reconstructed publication timestamps.
 
+## [1.0.30] — 2026-12-27
+
+Three skills lose an order that could do harm. No hook, command or program changed.
+
+### Fixed
+- `ls-debug` told the agent to stop every `electron.exe` before a build. That closes a running LiteSuite with all its
+  terminals and agents, and other Electron apps too. Now it may stop only a copy it started itself, by its process id.
+- `ls-litewatch` loaded a vision model by itself when none was loaded, which can push out the model you are working
+  with. Now it looks what is loaded, and asks.
+- `ls-gen-image-or-video` opened every call with a question dialog, even for values that have a default. Now it uses the
+  defaults, asks in one short message for what only you can know, and waits for a yes before a video that costs money.
+
 ## [1.0.29] — 2026-12-26
 
 A licence clean-up. No hook, command or program changed.
