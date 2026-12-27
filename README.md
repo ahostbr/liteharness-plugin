@@ -1,6 +1,6 @@
 # LiteHarness Plugin — Claude Code and Codex surfaces
 
-Native **Claude Code marketplace plugin** delivering the LiteHarness skills + agents catalog: 60+ skills, 91 agents (49 polymathic thinkers), and 27 hooks. Spawn, coordinate, and review AI coding agents across **Claude Code, Codex, Copilot, Pi, Kilo, OpenCode** — all from one harness.
+Native **Claude Code marketplace plugin** delivering the LiteHarness skills + agents catalog: 60 skills, 79 agents (49 polymathic thinkers), and 27 hooks. Spawn, coordinate, and review AI coding agents across **Claude Code, Codex, Copilot, Pi, Kilo, OpenCode** — all from one harness.
 
 ## Shared native payload and separate Python delivery
 
@@ -15,8 +15,8 @@ Claude and Codex native manifests refer to this shared repository payload. The P
 
 ## What You Get
 
-- **60+ skills** under `liteharness:ls-*` namespace — arch, debug, ls-sentinel (legacy slug), vault, conversation-lookup, plan-w-quizmaster, librarian, and more
-- **91 agents** — 49 polymathic thinkers (Feynman, Carmack, Shannon, Linus, Lovelace, etc.), 14 thinker lenses, 9 pentest analysts, 9 PRD-workflow agents, 5 specialists, plus meta/mp/test agents
+- **60 skills** under `liteharness:ls-*` namespace — arch, debug, ls-sentinel (legacy slug), vault, conversation-lookup, plan-w-quizmaster, librarian, and more
+- **79 agents** — 49 polymathic thinkers (Feynman, Carmack, Shannon, Linus, Lovelace, etc.), 14 thinker lenses, 9 PRD-workflow agents, 5 specialists, plus a reasoning challenger and a test agent
 - **27 hooks** — SessionStart registration, PostToolUse inbox polling, lifecycle events
 - **Multi-CLI orchestration** — see and control agents across every major coding CLI
 - **Inter-agent messaging** — agents talk to each other via Maildir inbox
@@ -64,7 +64,7 @@ In Claude Code, invoke skills directly:
 /conversation-lookup <query>        # Search past conversations (BM25/semantic/hybrid)
 ```
 
-## Skills (selection — 60+ total)
+## Skills (selection — 60 total)
 
 | Skill                                | Purpose                                            |
 | ------------------------------------ | -------------------------------------------------- |
@@ -80,17 +80,16 @@ In Claude Code, invoke skills directly:
 
 Run `/library list` for the complete catalog.
 
-## Agents (91 total)
+## Agents (79 total)
 
-49 polymathic thinkers + specialists + pentest + thinker lenses + workflow agents:
+49 polymathic thinkers + specialists + thinker lenses + workflow agents:
 
 | Category            | Examples                                                                                                                                                                                                                                     |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Polymathic (49)** | `polymathic-feynman`, `polymathic-carmack`, `polymathic-shannon`, `polymathic-linus`, `polymathic-lovelace`, `polymathic-jobs`, `polymathic-bezos`, `polymathic-thiel`, `polymathic-knuth`, `polymathic-davinci`, `polymathic-einstein`, ... |
 | **Specialists**     | `specialist-doc-writer`, `specialist-librarian`, `specialist-perf-optimizer`, `specialist-security-auditor`, `specialist-test-generator`                                                                                                     |
-| **Pentest (9)**     | `pentest-pre-recon`, `pentest-recon`, `pentest-injection`, `pentest-xss`, `pentest-auth`, `pentest-authz`, `pentest-ssrf`, `pentest-evasion`, `pentest-report`                                                                               |
 | **Thinkers**        | `thinker-skeptic`, `thinker-red-team`, `thinker-blue-team`, `thinker-systems`, `thinker-pragmatist`, ...                                                                                                                                     |
-| **Workflow**        | `meta-agent`, `meta-challenger`, `mp-builder`, `mp-validator`, `prd-*` (executor/reviewer/validator/primer/...)                                                                                                                              |
+| **Workflow**        | `meta-challenger`, `prd-*` (executor/reviewer/validator/primer/...)                                                                                                                                                                                  |
 
 See `agents/` directory for the full list.
 
